@@ -15,7 +15,7 @@
 | 文章分類總覽 | — | [依分類瀏覽](https://tomisagoodguy.github.io/landnote/blog/category/) |
 | 文章年度合輯 PDF | 2014–2026 | [線上閱讀與下載](https://tomisagoodguy.github.io/landnote/tags/)（講義頁「年度合輯」） |
 | 地政與估價師考古題 | <!-- stats:land_exams -->832 份<!-- /stats -->・<!-- stats:land_subjects -->74 科<!-- /stats --> | [科目目錄](landnotev3/地政考古題/README.md)・[整科合併 PDF](landnotev3/地政考古題/合併後PDF檔案/) |
-| 法律考古題 | <!-- stats:law_exams -->2,626 份<!-- /stats --> | [線上目錄](https://tomisagoodguy.github.io/landnote/law-exams/)・[科目目錄](landnotev3/高點法律考古題/README.md)・[整科合併 PDF](landnotev3/高點法律考古題/合併後PDF檔案/)（每月自動更新） |
+| 法律考古題 | <!-- stats:law_exams -->2,882 份<!-- /stats --> | [線上目錄](https://tomisagoodguy.github.io/landnote/law-exams/)・[科目目錄](landnotev3/高點法律考古題/README.md)・[整科合併 PDF](landnotev3/高點法律考古題/合併後PDF檔案/)（每月自動更新） |
 
 文章內文若引用的法條在發布後有修正，開頭會自動加上法規時效提醒（依全國法規資料庫的修正沿革）。文章與考古題雙向串連：文章底部列出「這篇文章考過哪些題目」，內文的法條連到站內的法條頁（現行條文、修正紀錄、歷屆考題、相關文章一次看）。
 
