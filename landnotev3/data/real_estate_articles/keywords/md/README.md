@@ -57,6 +57,7 @@
 | [定型化契約](keyword_定型化契約.md) | 6 |
 | [不動產市場](keyword_不動產市場.md) | 6 |
 | [信託財產](keyword_信託財產.md) | 6 |
+| [信託法](keyword_信託法.md) | 6 |
 | [非都市土地](keyword_非都市土地.md) | 6 |
 | [區域計畫法](keyword_區域計畫法.md) | 6 |
 | [耕地](keyword_耕地.md) | 6 |
@@ -65,6 +66,7 @@
 | [優先購買](keyword_優先購買.md) | 6 |
 | [財產權](keyword_財產權.md) | 6 |
 | [所有權](keyword_所有權.md) | 6 |
+| [信託行為](keyword_信託行為.md) | 6 |
 | [土地登記規則](keyword_土地登記規則.md) | 6 |
 | [徵收補償](keyword_徵收補償.md) | 6 |
 | [公寓大廈](keyword_公寓大廈.md) | 6 |
@@ -72,7 +74,6 @@
 | [遺贈](keyword_遺贈.md) | 5 |
 | [通貨膨脹](keyword_通貨膨脹.md) | 5 |
 | [塗銷登記](keyword_塗銷登記.md) | 5 |
-| [信託法](keyword_信託法.md) | 5 |
 | [不動產經紀業管理條例](keyword_不動產經紀業管理條例.md) | 5 |
 | [公同共有](keyword_公同共有.md) | 5 |
 | [共有物](keyword_共有物.md) | 5 |
@@ -91,7 +92,6 @@
 | [公告地價](keyword_公告地價.md) | 5 |
 | [不動產估價師](keyword_不動產估價師.md) | 5 |
 | [都市更新條例](keyword_都市更新條例.md) | 5 |
-| [信託行為](keyword_信託行為.md) | 5 |
 | [請求權](keyword_請求權.md) | 5 |
 | [囤房稅](keyword_囤房稅.md) | 5 |
 | [土地政策](keyword_土地政策.md) | 4 |
@@ -119,6 +119,7 @@
 | [稅基](keyword_稅基.md) | 4 |
 | [租賃住宅](keyword_租賃住宅.md) | 4 |
 | [收回權](keyword_收回權.md) | 4 |
+| [信託登記](keyword_信託登記.md) | 4 |
 | [稅率](keyword_稅率.md) | 4 |
 | [借名登記](keyword_借名登記.md) | 4 |
 | [空地稅](keyword_空地稅.md) | 4 |
@@ -165,7 +166,6 @@
 | [不動產投資分析](keyword_不動產投資分析.md) | 3 |
 | [公契](keyword_公契.md) | 3 |
 | [私契](keyword_私契.md) | 3 |
-| [信託登記](keyword_信託登記.md) | 3 |
 | [處分](keyword_處分.md) | 3 |
 | [碳足跡](keyword_碳足跡.md) | 3 |
 | [不動產價格](keyword_不動產價格.md) | 3 |
