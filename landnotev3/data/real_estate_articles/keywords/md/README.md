@@ -61,6 +61,7 @@
 | [非都市土地](keyword_非都市土地.md) | 6 |
 | [區域計畫法](keyword_區域計畫法.md) | 6 |
 | [耕地](keyword_耕地.md) | 6 |
+| [預告登記](keyword_預告登記.md) | 6 |
 | [所得稅](keyword_所得稅.md) | 6 |
 | [公共設施](keyword_公共設施.md) | 6 |
 | [優先購買](keyword_優先購買.md) | 6 |
@@ -79,7 +80,6 @@
 | [共有物](keyword_共有物.md) | 5 |
 | [公寓大廈管理條例](keyword_公寓大廈管理條例.md) | 5 |
 | [土地現值](keyword_土地現值.md) | 5 |
-| [預告登記](keyword_預告登記.md) | 5 |
 | [繼受取得](keyword_繼受取得.md) | 5 |
 | [原始取得](keyword_原始取得.md) | 5 |
 | [稅捐稽徵法](keyword_稅捐稽徵法.md) | 5 |
@@ -91,6 +91,7 @@
 | [土地法第12條](keyword_土地法第12條.md) | 5 |
 | [公告地價](keyword_公告地價.md) | 5 |
 | [不動產估價師](keyword_不動產估價師.md) | 5 |
+| [信託登記](keyword_信託登記.md) | 5 |
 | [都市更新條例](keyword_都市更新條例.md) | 5 |
 | [請求權](keyword_請求權.md) | 5 |
 | [囤房稅](keyword_囤房稅.md) | 5 |
@@ -119,7 +120,6 @@
 | [稅基](keyword_稅基.md) | 4 |
 | [租賃住宅](keyword_租賃住宅.md) | 4 |
 | [收回權](keyword_收回權.md) | 4 |
-| [信託登記](keyword_信託登記.md) | 4 |
 | [稅率](keyword_稅率.md) | 4 |
 | [借名登記](keyword_借名登記.md) | 4 |
 | [空地稅](keyword_空地稅.md) | 4 |
