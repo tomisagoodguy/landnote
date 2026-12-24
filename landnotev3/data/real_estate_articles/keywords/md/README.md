@@ -53,12 +53,14 @@
 | [不動產經紀人](keyword_不動產經紀人.md) | 7 |
 | [都市更新](keyword_都市更新.md) | 7 |
 | [土地法規](keyword_土地法規.md) | 7 |
+| [預告登記](keyword_預告登記.md) | 7 |
 | [公寓大廈](keyword_公寓大廈.md) | 6 |
 | [定型化契約](keyword_定型化契約.md) | 6 |
 | [所得稅](keyword_所得稅.md) | 6 |
 | [耕地](keyword_耕地.md) | 6 |
 | [非都市土地](keyword_非都市土地.md) | 6 |
 | [優先購買](keyword_優先購買.md) | 6 |
+| [信託登記](keyword_信託登記.md) | 6 |
 | [徵收補償](keyword_徵收補償.md) | 6 |
 | [登記](keyword_登記.md) | 6 |
 | [公共設施](keyword_公共設施.md) | 6 |
@@ -69,7 +71,6 @@
 | [不動產市場](keyword_不動產市場.md) | 6 |
 | [區域計畫法](keyword_區域計畫法.md) | 6 |
 | [土地登記規則](keyword_土地登記規則.md) | 6 |
-| [預告登記](keyword_預告登記.md) | 6 |
 | [所有權](keyword_所有權.md) | 6 |
 | [信託財產](keyword_信託財產.md) | 6 |
 | [繼受取得](keyword_繼受取得.md) | 5 |
@@ -80,7 +81,6 @@
 | [囤房稅](keyword_囤房稅.md) | 5 |
 | [都市更新條例](keyword_都市更新條例.md) | 5 |
 | [公同共有](keyword_公同共有.md) | 5 |
-| [信託登記](keyword_信託登記.md) | 5 |
 | [共有物](keyword_共有物.md) | 5 |
 | [稅捐稽徵法](keyword_稅捐稽徵法.md) | 5 |
 | [不動產經紀業管理條例](keyword_不動產經紀業管理條例.md) | 5 |
@@ -306,6 +306,7 @@
 | [建築法](keyword_建築法.md) | 2 |
 | [滯納金](keyword_滯納金.md) | 2 |
 | [租賃](keyword_租賃.md) | 2 |
+| [移轉](keyword_移轉.md) | 2 |
 | [共有物所有權](keyword_共有物所有權.md) | 2 |
 | [登記絕對效力](keyword_登記絕對效力.md) | 2 |
 | [登記損害賠償](keyword_登記損害賠償.md) | 2 |
@@ -798,7 +799,6 @@
 | [全球性糧荒](keyword_全球性糧荒.md) | 1 |
 | [房屋預售](keyword_房屋預售.md) | 1 |
 | [房價飆漲](keyword_房價飆漲.md) | 1 |
-| [移轉](keyword_移轉.md) | 1 |
 | [不動產所有權](keyword_不動產所有權.md) | 1 |
 | [土地法第14條](keyword_土地法第14條.md) | 1 |
 | [水道浮覆地](keyword_水道浮覆地.md) | 1 |
