@@ -91,6 +91,7 @@
 | [退稅](keyword_退稅.md) | 5 |
 | [土地法第12條](keyword_土地法第12條.md) | 5 |
 | [建物所有權](keyword_建物所有權.md) | 5 |
+| [三七五租約](keyword_三七五租約.md) | 5 |
 | [請求權](keyword_請求權.md) | 5 |
 | [通貨膨脹](keyword_通貨膨脹.md) | 5 |
 | [不動產估價師](keyword_不動產估價師.md) | 5 |
@@ -108,6 +109,7 @@
 | [借名登記](keyword_借名登記.md) | 4 |
 | [市場失靈](keyword_市場失靈.md) | 4 |
 | [房價](keyword_房價.md) | 4 |
+| [耕地三七五減租條例](keyword_耕地三七五減租條例.md) | 4 |
 | [受託人](keyword_受託人.md) | 4 |
 | [受益人](keyword_受益人.md) | 4 |
 | [稅率](keyword_稅率.md) | 4 |
@@ -117,7 +119,6 @@
 | [土地稅法](keyword_土地稅法.md) | 4 |
 | [租稅](keyword_租稅.md) | 4 |
 | [登記遺漏](keyword_登記遺漏.md) | 4 |
-| [三七五租約](keyword_三七五租約.md) | 4 |
 | [租賃權](keyword_租賃權.md) | 4 |
 | [廢止徵收](keyword_廢止徵收.md) | 4 |
 | [抵押權](keyword_抵押權.md) | 4 |
@@ -155,7 +156,6 @@
 | [公平交易法](keyword_公平交易法.md) | 3 |
 | [消費者保護法](keyword_消費者保護法.md) | 3 |
 | [土地分割](keyword_土地分割.md) | 3 |
-| [耕地三七五減租條例](keyword_耕地三七五減租條例.md) | 3 |
 | [平均地權](keyword_平均地權.md) | 3 |
 | [地號](keyword_地號.md) | 3 |
 | [建號](keyword_建號.md) | 3 |
@@ -233,6 +233,7 @@
 | [負擔行為](keyword_負擔行為.md) | 2 |
 | [地上權登記](keyword_地上權登記.md) | 2 |
 | [耕地租用](keyword_耕地租用.md) | 2 |
+| [收回自耕](keyword_收回自耕.md) | 2 |
 | [國土保育費](keyword_國土保育費.md) | 2 |
 | [影響費](keyword_影響費.md) | 2 |
 | [都市計畫法](keyword_都市計畫法.md) | 2 |
@@ -512,7 +513,6 @@
 | [分割限制](keyword_分割限制.md) | 1 |
 | [紅單交易](keyword_紅單交易.md) | 1 |
 | [地上權實例](keyword_地上權實例.md) | 1 |
-| [收回自耕](keyword_收回自耕.md) | 1 |
 | [地籍清理](keyword_地籍清理.md) | 1 |
 | [開發影響費](keyword_開發影響費.md) | 1 |
 | [虛坪改革](keyword_虛坪改革.md) | 1 |
